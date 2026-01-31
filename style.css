@@ -1,0 +1,201 @@
+* { box-sizing: border-box; margin: 0; padding: 0; }
+    body { font-family: 'Segoe UI', sans-serif; color: #1e293b; background: #ffffff; }
+
+    /* NAV */
+    nav {
+      position: sticky; 
+      top: 0; 
+      z-index: 1000;
+      background: #0f172a; 
+      color: #fff;
+      display: flex; 
+      justify-content: space-between; 
+      align-items: center;
+      padding: 1rem 2rem;
+    }
+    nav a { 
+      color: #e5e7eb; 
+      margin-left: 1rem; 
+      text-decoration: none; 
+      font-size: 0.95rem; 
+    }
+
+      nav a:hover{
+        color: #38bdf8;
+      }
+
+      nav strong{
+        font-size: 20px;
+        font-weight: 900;
+      }
+      /* HERO */
+    .hero {
+      min-height: 90vh;
+      background: linear-gradient(135deg, #020617, #0f172a);
+      color: #ffffff;
+      display: flex; 
+      flex-direction: column; 
+      justify-content: center; 
+      align-items: center;
+      text-align: center; 
+      padding: 2rem;
+    }
+    .hero h1 { 
+      font-size: 2.6rem; 
+      margin-bottom: 0.5rem; 
+    }
+
+    .hero h2 {
+      font-size: 2.5rem;
+      min-height: 3rem;
+      color: white;
+    }
+
+    .hero .btn {
+      margin-top: 1.5rem;
+      background: #38bdf8; 
+      color: #020617;
+      padding: 0.8rem 1.6rem; 
+      border-radius: 8px;
+      font-weight: 600; 
+      text-decoration: none; 
+      display: inline-block;
+    }
+
+    /* SECTIONS */
+    .section { 
+      padding: 4rem 2rem; 
+      max-width: 1100px; 
+      margin: auto; 
+    }
+
+    .section.dark { 
+      background: #f1f5f9; 
+    }
+    .section p{
+      text-align: justify;
+    }
+    h2 { 
+      margin-bottom: 1rem; 
+      color: #020617; 
+    }
+
+      /* GRID */
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 1.5rem;
+    }
+
+    /* CARD ANIMATION */
+    .card {
+      background: #ffffff;
+      padding: 1.6rem;
+      border-radius: 12px;
+      box-shadow: 0 10px 25px rgba(0,0,0,0.1);
+      transition: transform 0.3s ease, box-shadow 0.3s ease;
+    }
+
+    .card:hover {
+      transform: translateY(-6px);
+      box-shadow: 0 15px 30px rgba(0,0,0,0.12);
+    }
+
+
+    /* DROPDOWN CONTENT */
+    .more {
+      max-height: 0;
+      overflow: hidden;
+      transition: max-height 0.4s ease;
+    }
+    .card.open .more {
+      max-height: 200px;
+    }
+
+
+    /* BUTTON */
+    .btn {
+      margin-top: 1rem;
+      background: #38bdf8;
+      color: #020617;
+      padding: 0.6rem 1.2rem;
+      border: none;
+      border-radius: 6px;
+      cursor: pointer;
+      font-weight: 600;
+    }
+
+    /* ABOUT READ MORE */
+    .about-more {
+      max-height: 0;
+      overflow: hidden;
+      transition: max-height 0.5s ease;
+    }
+    .about-more.open {
+      max-height: 500px;
+    }
+
+
+    /* SKILLS */
+    .skills span {
+      display: inline-block;
+      background: #e2e8f0;
+      margin: 0.4rem;
+      padding: 0.5rem 1rem;
+      border-radius: 20px;
+      font-size: 0.9rem;
+    }
+
+    /* GALLERY */
+    .gallery {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+      gap: 1rem;
+    }
+
+    .gallery img {
+      width: 100%;
+      height: 250px;
+      border-radius: 14px;
+      object-fit: cover;
+      object-position: center;
+    }
+
+    /* CONTACT */
+  #contact h4{
+    font-style: italic;
+    font-weight: lighter;
+    margin-bottom: 20px;
+  }
+    form { 
+      max-width: 520px; 
+      margin-top: 1rem; 
+    }
+
+    label { 
+      display: block; 
+      margin-top: 1rem; 
+      font-weight: 500;
+    }
+
+    input, textarea {
+      width: 100%; 
+      padding: 0.7rem; 
+      margin-top: 0.4rem;
+      border-radius: 6px; 
+      border: 1px solid #cbd5e1;
+      font-family: inherit;
+    }
+
+    button { 
+      border: none; 
+      cursor: pointer; 
+    }
+
+    /* FOOTER */
+    footer {
+      background: #020617; 
+      color: #cbd5f5;
+      text-align: center; 
+      padding: 1.5rem;
+    }

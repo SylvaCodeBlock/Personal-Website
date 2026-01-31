@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Ephraim Chinonyerem Sylva | Personal Website</title>
+
+    <link rel="stylesheet" href="style.css">
+    
+</head>
+<body>
+
+  <nav>
+    <strong>E. C. S.</strong>
+    <div>
+      <a href="#about">About</a>
+      <a href="#education">Education</a>
+      <a href="#experience">Professional Experience</a>
+      <a href="#skills">Competencies & Skills</a>
+      <a href="#gallery">Gallery</a>
+      <a href="#contact">Contact</a>
+    </div>
+  </nav>
+
+  <!-- HERO -->
+  <section class="hero">
+    <h1>Ephraim Chinonyerem Sylva</h1>
+    <h2 id="typingText"></h2>
+  
+    <a href="#contact" class="btn">Contact Me</a>
+  </section>
+
+  <!-- ABOUT -->
+  <section id="about" class="section">
+    <h2>About Me</h2>
+    <p>
+    I am a dependable and detail-oriented individual with a strong interest in contributing meaningfully to solving problems that advance organizational goals and drive sustainable success. I am highly motivated, diligent, and continuously eager to learn, particularly in emerging technologies and evolving business environments. My ability to adapt quickly allows me to work effectively both independently and within collaborative teams.
+  </p>
+
+  <div id="aboutMore" class="about-more">
+    <p style="margin-top:1rem;">
+      I have demonstrated leadership and organizational skills through roles that required responsibility, discipline, and service. As Senior School Prefect at Community Technical College, Calabar Municipal, I contributed to maintaining order, supporting school administration, and representing student interests. In addition, I have served for several years as a Teens Sunday School Review Coordinator with Teen Solution Nigeria, where I helped organize educational programs, guide young learners, and support faith-based developmental initiatives. <br>
+
+<br>I am open to working or studying anywhere within the country and am equally willing to explore opportunities abroad, as I value growth through exposure, diversity, and new challenges. Beyond my professional interests, I enjoy discovery and continuous learning, creating music, engaging in productive thinking, and watching anime—activities that foster creativity, reflection, and balance. <br>
+
+<br> Overall, I am driven by purpose, guided by integrity, and committed to continuous personal and professional development.
+    </p>
+  </div>
+
+  <button id="aboutBtn" class="btn" onclick="toggleAbout()">Read More</button>
+  </section>
+
+
+  <!-- EDUCATION -->
+  <section id="education" class="section dark">
+    <h2>Education</h2>
+    <div class="grid">
+      <div class="card">
+        <h3>B.Sc. Computer Science</h3>
+        <p>Global Wealth University, Togo</p>
+        <strong>2022 – 2025</strong>
+      </div>
+      <div class="card">
+        <h3>Senior School Certificate</h3>
+        <p>Community Technical College, Calabar Municipal</p>
+        <strong>2018 – 2020</strong>
+      </div>
+      <div class="card">
+        <h3>First School Leaving Certificate</h3>
+        <p>Favour Nursery and Primary School, Calabar South</p>
+        <strong>2010</strong>
+      </div>
+    </div>
+  </section>
+
+
+  <!-- EXPERIENCE -->
+  <section id="experience" class="section">
+    <h2>Professional Experience</h2>
+    <div class="grid">
+      <div class="card">
+      <h3>Laboratory Assistant – Pacific Computers</h3>
+      <strong>2021</strong>
+      <div class="more">
+        <p>Assisted in teaching and demonstrating computer tools to students.</p>
+      </div>
+      <button class="btn" onclick="toggleCard(this)">Read More</button>
+
+    </div>
+
+    <div class="card">
+      <h3>Computer Instructor – Kera Basil Foundation (KBF)</h3>
+      <strong>2021–2022</strong>
+      <div class="more">
+        <p>Conducted lessons and managed online and onsite publicity.</p>
+      </div>
+      <button class="btn" onclick="toggleCard(this)">Read More</button>
+
+    </div>
+
+    <div class="card">
+      <h3>Intern – Federal Neuro Psychiatric Hospital (FNPH)</h3>
+      <strong>2025</strong>
+      <div class="more">
+        <p>Developed a pharmaceutical web system for hospital operations.</p>
+      </div>
+      <button class="btn" onclick="toggleCard(this)">Read More</button>
+
+    </div>
+
+    <div class="card">
+      <h3>IT Personal & Instructor – Elyon Oak Tech</h3>
+      <strong>2025</strong>
+      <div class="more">
+        <p>Taught the use of Microsoft Word, Excel, PowerPoint and Corel Draw while managing the establishment.</p>
+      </div>
+      <button class="btn" onclick="toggleCard(this)">Read More</button>
+
+    </div>
+    </div>
+  </section>
+
+  <!-- cOMPETENCIES AND SKILLS -->
+  <section id="skills" class="section dark">
+    <h2>Competencies & Skills</h2>
+    <div class="skills">
+      <span>Easily Teachable</span><span>Deligent and efficient in meeting commitments and deadlines</span><span>Readily collaborates in teams-work solutions in diverse settings</span>
+      <span>Microsoft Office</span><span>javaScript</span>
+      <span>React</span><span>Corel Draw</span><span>Canva</span>
+    </div>
+  </section>
+
+  <!-- GALLERY -->
+  <section id="gallery" class="section">
+    <h2>Gallery</h2>
+    <div class="gallery">
+      <img src="./Images/Alpha (1).jpg" alt="" id="one">
+      <img src="./Images/Alpha (2).jpg" alt="" id="two">
+      <img src="./Images/Alpha (3).jpg" alt="" id="three">
+      <img src="./Images/Alpha (4).jpg" alt="" id="four">
+      <img src="./Images/Alpha (5).jpg" alt="" id="five">
+
+    </div>
+  </section>
+
+  <section id="contact" class="section dark">
+    <h4>Email: flamesb65@gmail.com | Phone: +234 8057569843</h4>
+    <h2>Contact Me</h2>
+    
+    <form>
+      <label>Name</label>
+      <input type="text" placeholder="Your name" required />
+      <label>Email</label>
+      <input type="email" placeholder="Your email" required />
+      <label>Message</label>
+      <textarea rows="4" placeholder="Your message" required></textarea>
+      <button class="btn" type="submit">Send Message</button>
+    </form>
+  </section>
+
+  <!-- FOOTER -->
+  <footer>
+    © 2026 Ephraim Chinonyerem Sylva
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
